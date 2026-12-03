@@ -1,0 +1,36 @@
+/*CSS by Eddy Curet */
+/*Color Pallette
+
+coffee brown = #89715e;
+bland beige = #A69B92
+lighter beige = #D9D0C7
+off white = #F2EEEB
+jet black = #000000
+
+*/
+
+/*GLOBAL (base) Mobile First */
+body{
+    font-family: Helvetica, Arial, sans-serif;
+    margin:0;
+    background-color: #000000;
+    color: #F2EEEB;
+    min-width: 500px;
+    display:grid;
+    grid-template-columns:1fr;
+}
+header {
+    background-color: #1e293b;
+    text-align:center;
+    padding:1rem;
+}
+header h1 {
+    margin:0;
+}
+header p {
+    margin-top: 0.5rem;
+    color: #94a3b8;
+}
+h2{
+    text-transform:uppercase;
+}
