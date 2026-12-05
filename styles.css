@@ -2,7 +2,9 @@
 /*Color Pallette
 
 purple = rgb(159, 46, 224);
-gold rgb(251, 211, 131);
+light Purple = rgb(149, 87, 156);  
+beige gold rgb(251, 211, 131);
+gold=rgb(241, 173, 37);
 lighter beige = #D9D0C7
 off white = #F2EEEB
 jet black = #000000
@@ -97,7 +99,7 @@ img {
 }
 .card-row > section {
   flex:1 1 200px;
-  background-color:rgb(177, 116, 183);
+  background-color:rgb(149, 87, 156);
   padding:.2rem;
   margin:.2rem;
 }
@@ -141,18 +143,19 @@ section a:hover{
 }
 
 aside{
+  width:auto;
   grid-column:1;
-  display:flex;
+  display:flex; 
   flex-direction:column;
-    background-color:rgb(177, 116, 183);
+    background-color:rgb(149, 87, 156);
     border:solid;
     border-color:rgb(84, 53, 85);
     border-width:4px;
     padding:.5rem;
-    margin:.5rem;
+    margin:.7rem;
 }
 
 aside, li{
     text-decoration:none;
-    list-style:none;  
+    list-style:none;
 }
